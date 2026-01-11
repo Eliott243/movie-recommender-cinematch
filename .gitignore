@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Data (Don't commit large datasets)
+data/
+!data/.gitkeep
+
+# Local settings
+.vscode/
+.idea/
+*.log
+
+# Mac
+.DS_Store
